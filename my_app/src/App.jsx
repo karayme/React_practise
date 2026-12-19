@@ -2,7 +2,8 @@
 import Footer from './components/Footer'
 import Header from './components/Header'
 import Hero from './components/Hero'
-import About from './pages/About'
+import About from './pages/about'
+import Services from './pages/Services'
 import {BrowserRouter, Routes, Route} from "react-router"
 
 
@@ -13,6 +14,8 @@ function App() {
   <Routes>
     <Route path="/" element = {<Hero />}/>
     <Route path='/About' element = {<About />}/>
+    <Route path='/Services' element = {<Services />}/>
+
   </Routes>
   <Footer />
     </BrowserRouter>
