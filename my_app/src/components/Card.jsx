@@ -1,8 +1,8 @@
-const ServicesCard =({title, children}) =>{
+const ServicesCard =({title, description}) =>{
     return(
-        <div className="border p-3 rounded-xl text-center" m-5 >
+        <div className="border p-3 rounded-xl text-center w-56">
             <h2 className="text-b font-black text-2xl ">{title}</h2>
-            {children}
+            <p className="p-3 text-center">{description}</p>
             
         </div>
     )
