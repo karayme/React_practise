@@ -18,10 +18,12 @@ const Sercives = [
     }
 ]
 
+let companyName = "RaysTech company";
 export default function Services(){
+    if(!companyName) return <p>"There is no companyName provided!"</p>
     return(
         <section className="h-screen m-5 p-5 ">
-            <h1 className="text-b text-2xl text-center">Welcome to the services section </h1>
+            <h1 className="text-b text-2xl text-center">{companyName} services  </h1>
            <div className="flex justify-between m-5">
                 {
                     Sercives.map(service => 
