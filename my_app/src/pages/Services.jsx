@@ -1,6 +1,6 @@
 import React from "react";
 import ServicesCard from "../components/Card.jsx";
-const Sercives = [
+const ServicesItems = [
     {
         id: 1,
         title: "software dev",
@@ -18,15 +18,16 @@ const Sercives = [
     }
 ]
 
-let companyName = "RaysTech company";
+
 export default function Services(){
+    let companyName = "RaysTech company";
     if(!companyName) return <p>"There is no companyName provided!"</p>
     return(
         <section className="h-screen m-5 p-5 ">
             <h1 className="text-b text-2xl text-center">{companyName} services  </h1>
-           <div className="flex justify-between m-5">
+           <div className="flex justify-around m-5">
                 {
-                    Sercives.map(service => 
+                    ServicesItems.map(service => 
                         <ServicesCard title={service.title} description= {service.description} key={service.id}/>
                     )
                 }

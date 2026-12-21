@@ -9,6 +9,7 @@ export default function Header(){
                 <NavLink to ="/" className="m-4">Home</NavLink>
                 <NavLink to="About" className="m-4">About </NavLink>
                 <NavLink to="Services" className="m-4">Services</NavLink>
+                <NavLink to="Products" className="m-4">Products</NavLink>
                 <NavLink to="Contact" className="m-4">Contact</NavLink>
             </ul>
         </div>
